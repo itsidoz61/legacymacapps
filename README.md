@@ -1,4 +1,7 @@
 ## Legacy Mac Apps
+
+**This repo has moved! We have moved to [this repo](https://github.com/itsidoz61/itsidoz61.github.io)**
+
 This repository includes some old Mac software, for Mac OS X, OS X, and macOS. (Yes, these are different)
 
 Some apps did require to be paid back in the day, but now they can be activated with no problem today. Any keys found will have a source linked.
