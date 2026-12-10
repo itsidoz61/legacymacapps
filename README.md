@@ -4,6 +4,7 @@ This repository includes some old Mac software, for Mac OS X, OS X, and macOS. (
 Some apps did require to be paid back in the day, but now they can be activated with no problem today. Any keys found will have a source linked.
 This is for **ARCHIVAL PURPOSES ONLY**
 
+Some software may be split into multiple archive files, because of the Github 2GB file limit.
 # Archived Software List
 >Ripit 1.6.9
 
